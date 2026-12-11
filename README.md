@@ -1,5 +1,5 @@
-# 💫 About Me:
-## 💫 About Me<br><br>AI Engineering student (DUT IA @ EST Tétouan) and 1337 student, focused on **agentic AI and RAG**.<br><br>- 🔭 Building **MoroccoTech AI Support**: an agentic RAG support bot with human handoff, 741 tests incl. 35 prompt-injection attacks in CI, and RAGAS evaluation in 5 languages (EN, AR, FR, Darija).<br>- 🌱 Learning LangGraph, LangSmith tracing and LoRA fine-tuning.<br>- 🛠️ Next: **RAG CORE**, a reusable RAG toolkit extracted from real projects.<br>- 🎯 Open to AI Engineering internships.<br>- 💬 Ask me about RAG, LLM evaluation and testing AI systems.
+## 💫 About Me:
+<br><br>AI Engineering student (DUT IA @ EST Tétouan) and 1337 student, focused on **agentic AI and RAG**.<br><br>- 🔭 Building **MoroccoTech AI Support**: an agentic RAG support bot with human handoff, 741 tests incl. 35 prompt-injection attacks in CI, and RAGAS evaluation in 5 languages (EN, AR, FR, Darija).<br>- 🌱 Learning LangGraph, LangSmith tracing and LoRA fine-tuning.<br>- 🛠️ Next: **RAG CORE**, a reusable RAG toolkit extracted from real projects.<br>- 🎯 Open to AI Engineering internships.<br>- 💬 Ask me about RAG, LLM evaluation and testing AI systems.
 
 
 ## 🌐 Socials:
