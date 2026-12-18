@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="286" viewBox="0 0 1120 286" role="img" aria-labelledby="t d"><title id="t">PolyChat AI</title><desc id="d">Hybrid retrieval and human handoff visualized as an interconnected network.</desc><defs>
+<linearGradient id="bg"><stop stop-color="#0F1020"/><stop offset="1" stop-color="#17142F"/></linearGradient><linearGradient id="gl"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#14B8A6"/></linearGradient><pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#B1A5EB" opacity=".12"/></pattern></defs>
+<rect x="1" y="1" width="1118" height="284" rx="16" fill="url(#bg)" stroke="#555079" stroke-width="2"/><rect x="650" y="12" width="458" height="262" rx="12" fill="url(#dot)"/>
+<g transform="translate(40 36)"><rect width="12" height="12" rx="3" fill="#14B8A6"/><text x="25" y="12" font-family="Consolas,monospace" font-size="14" letter-spacing="2" fill="#8DE9DA">FLAGSHIP PROJECT</text></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="40" y="114" font-size="53" font-weight="700" fill="#F6F3FF">PolyChat AI</text><text x="42" y="154" font-size="23" fill="#D5D0EA">Multilingual agentic customer support.</text><text x="42" y="185" font-size="19" fill="#A8ADC6">Grounded answers. Human handoff. Measurable quality.</text></g>
+<path d="M42 215H602" stroke="#343451"/>
+<g font-size="15" font-family="Consolas,monospace"><text x="42" y="248" fill="#C5A8FF">LangGraph</text><text x="185" y="248" fill="#A9DFDA">FastAPI</text><text x="307" y="248" fill="#C5A8FF">pgvector</text><text x="447" y="248" fill="#A9DFDA">RAGAS</text></g>
+<g transform="translate(638 16)" fill="none">
+<g stroke="#8E85BE" stroke-width="1.8" stroke-opacity=".65"><path d="M74 126H146M244 126H316M195 77V43H365V66M195 175V209H365V186M365 108V148"/></g>
+<g stroke="url(#gl)" stroke-width="3" stroke-linecap="round"><path d="M74 126H146" stroke-dasharray="14 58"><animate attributeName="stroke-dashoffset" from="0" to="-72" dur="2.8s" repeatCount="indefinite"/></path><path d="M244 126H316" stroke-dasharray="14 58"><animate attributeName="stroke-dashoffset" from="0" to="-72" dur="2.8s" repeatCount="indefinite"/></path></g>
+<rect x="8" y="96" width="66" height="60" rx="14" fill="#151B33" stroke="#8771D7"/><path d="M24 112h33v20H43l-9 8v-8H24z" stroke="#BDA9FC" stroke-width="2"/>
+<rect x="146" y="77" width="98" height="98" rx="22" fill="#241A49" stroke="url(#gl)" stroke-width="2.5"/><g fill="#AB80FA"><circle cx="195" cy="126" r="23" opacity=".18"/><circle cx="195" cy="126" r="7"/></g>
+<g stroke="#C1A4FA" stroke-width="1.6" stroke-linecap="round"><path d="M195 96V109M195 143V156M165 126H178M212 126H225M174 105L184 115M206 137L216 147M174 147L184 137M206 115L216 105"/></g>
+<rect x="316" y="66" width="98" height="42" rx="10" fill="#152A34" stroke="#3FADAA"/><rect x="316" y="148" width="98" height="42" rx="10" fill="#25263B" stroke="#A691D4"/><rect x="316" y="110" width="98" height="32" rx="8" fill="#1B2235" stroke="#6E7BA8"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="12" text-anchor="middle"><text x="365" y="92" fill="#AAF1DF">HYBRID RAG</text><text x="365" y="130" fill="#BFC8E8">SQL</text><text x="365" y="174" fill="#E2D2FF">HUMAN</text></g>
+<g font-family="Consolas,monospace" font-size="11" letter-spacing="1" text-anchor="middle" fill="#B0B7D3"><text x="41" y="177">INPUT</text><text x="195" y="198">AGENT</text><text x="365" y="231">TOOLS</text></g></g>
+</svg>

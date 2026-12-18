@@ -1,18 +1,55 @@
-## 💫 About Me:
-<br><br>AI Engineering student (DUT IA @ EST Tétouan) and 1337 student, focused on **agentic AI and RAG**.<br><br>- 🔭 Building **MoroccoTech AI Support**: an agentic RAG support bot with human handoff, 741 tests incl. 35 prompt-injection attacks in CI, and RAGAS evaluation in 5 languages (EN, AR, FR, Darija).<br>- 🌱 Learning LangGraph, LangSmith tracing and LoRA fine-tuning.<br>- 🛠️ Next: **RAG CORE**, a reusable RAG toolkit extracted from real projects.<br>- 🎯 Open to AI Engineering internships.<br>- 💬 Ask me about RAG, LLM evaluation and testing AI systems.
+<div align="center">
+  <img src="assets/identity.svg" width="100%" alt="Mohamed Amine Boukal — AI engineering in Morocco. Building intelligence with a reason to be trusted." />
+</div>
 
+I'm an **AI engineering student at EST Tétouan** and a **1337 student**, exploring how to make LLM-powered systems grounded, measurable, and useful beyond a demo.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mohamed-amine-boukal-2614b1370) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mamineboukal@gmail.com) 
+Currently working at the intersection of **agentic AI, retrieval systems, and evaluation**.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=plastic&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=plastic&logo=numpy&logoColor=blue) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mamineboukal-cyber&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mamineboukal-cyber&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mamineboukal-cyber&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[LinkedIn](https://www.linkedin.com/in/mohamed-amine-boukal-2614b1370/) · [Email](mailto:mamineboukal@gmail.com) · **Open to AI engineering internships**
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mamineboukal-cyber&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## The experiments
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="https://github.com/mamineboukal-cyber/PolyChat-AI">
+  <img src="assets/polychat.svg" width="100%" alt="PolyChat AI — multilingual agentic RAG, hybrid search, SQL and human handoff. Explore repository." />
+</a>
+
+**AI customer support that knows when to ask a human.** PolyChat answers from real product and knowledge-base data in English, French, Arabic and Moroccan Darija (Arabic and Latin scripts), and escalates when it cannot answer.
+
+| 1,042 | 295 | 50 / 50 |
+| :---: | :---: | :---: |
+| Python tests in CI | React tests in CI | Correct routes on the evaluation set |
+
+<sub>Figures from the project's documented test suite and 50-question routing evaluation; routing accuracy is not general answer accuracy.</sub>
+
+[Explore PolyChat AI →](https://github.com/mamineboukal-cyber/PolyChat-AI) · [Architecture & evaluation →](https://github.com/mamineboukal-cyber/PolyChat-AI#architecture)
+
+<br/>
+
+<a href="https://github.com/mamineboukal-cyber/Smart_Cleaner"><img src="assets/smart-cleaner.svg" width="49%" alt="Smart Cleaner — leakage-aware data preparation for machine learning" /></a>
+<a href="https://github.com/mamineboukal-cyber/EST-Connect"><img src="assets/est-connect.svg" width="49%" alt="EST Connect — a student community platform" /></a>
+
+- **[Smart Cleaner](https://github.com/mamineboukal-cyber/Smart_Cleaner)** — interpretable preprocessing recommendations, train-only statistics and reproducible exports.
+- **[EST Connect](https://github.com/mamineboukal-cyber/EST-Connect)** — student platform built with FastAPI, PostgreSQL and Google OAuth.
+- **[DuoHabit](https://github.com/mamineboukal-cyber/DuoHabit)** — a two-person habit tracker with shared accountability and game mechanics.
+
+## Beyond the current build
+
+| Direction | What I'm exploring |
+| :--- | :--- |
+| **Agentic systems** | LangGraph, tool calling and human-in-the-loop workflows |
+| **Reliable intelligence** | Hybrid RAG, LLM evaluation, prompt-injection testing |
+| **Learning frontier** | LangSmith tracing, LoRA fine-tuning |
+| **Next experiment** | RAG CORE — a reusable toolkit extracted from real RAG projects |
+
+`Python` · `C` · `FastAPI` · `PostgreSQL / pgvector` · `React` · `Docker` · `GitHub Actions`
+
+---
+
+<div align="center">
+
+<sub>BUILD • MEASURE • ITERATE</sub>
+
+[Explore all repositories ↗](https://github.com/mamineboukal-cyber?tab=repositories)
+
+</div>
