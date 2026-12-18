@@ -1,55 +1,36 @@
+<!-- Cosmic portfolio: original, scalable SVG artwork. -->
 <div align="center">
-  <img src="assets/identity.svg" width="100%" alt="Mohamed Amine Boukal — AI engineering in Morocco. Building intelligence with a reason to be trusted." />
+  <img src="assets/v2/identity.svg" width="100%" alt="Mohamed Amine Boukal — AI engineering student at EST Tétouan and 1337 student. Building intelligence with a reason to be trusted." />
 </div>
-
-I'm an **AI engineering student at EST Tétouan** and a **1337 student**, exploring how to make LLM-powered systems grounded, measurable, and useful beyond a demo.
-
-Currently working at the intersection of **agentic AI, retrieval systems, and evaluation**.
-
-[LinkedIn](https://www.linkedin.com/in/mohamed-amine-boukal-2614b1370/) · [Email](mailto:mamineboukal@gmail.com) · **Open to AI engineering internships**
-
-## The experiments
-
-<a href="https://github.com/mamineboukal-cyber/PolyChat-AI">
-  <img src="assets/polychat.svg" width="100%" alt="PolyChat AI — multilingual agentic RAG, hybrid search, SQL and human handoff. Explore repository." />
-</a>
-
-**AI customer support that knows when to ask a human.** PolyChat answers from real product and knowledge-base data in English, French, Arabic and Moroccan Darija (Arabic and Latin scripts), and escalates when it cannot answer.
-
-| 1,042 | 295 | 50 / 50 |
-| :---: | :---: | :---: |
-| Python tests in CI | React tests in CI | Correct routes on the evaluation set |
-
-<sub>Figures from the project's documented test suite and 50-question routing evaluation; routing accuracy is not general answer accuracy.</sub>
-
-[Explore PolyChat AI →](https://github.com/mamineboukal-cyber/PolyChat-AI) · [Architecture & evaluation →](https://github.com/mamineboukal-cyber/PolyChat-AI#architecture)
 
 <br/>
 
-<a href="https://github.com/mamineboukal-cyber/Smart_Cleaner"><img src="assets/smart-cleaner.svg" width="49%" alt="Smart Cleaner — leakage-aware data preparation for machine learning" /></a>
-<a href="https://github.com/mamineboukal-cyber/EST-Connect"><img src="assets/est-connect.svg" width="49%" alt="EST Connect — a student community platform" /></a>
+<a href="https://github.com/mamineboukal-cyber/PolyChat-AI"><img src="assets/v2/polychat.svg" width="100%" alt="PolyChat AI — flagship multilingual agentic RAG support with hybrid search and human handoff. 1,042 Python and 295 React tests in CI. 50/50 correct routes on its 50-question evaluation, not general answer accuracy. Open repository." /></a>
 
-- **[Smart Cleaner](https://github.com/mamineboukal-cyber/Smart_Cleaner)** — interpretable preprocessing recommendations, train-only statistics and reproducible exports.
-- **[EST Connect](https://github.com/mamineboukal-cyber/EST-Connect)** — student platform built with FastAPI, PostgreSQL and Google OAuth.
-- **[DuoHabit](https://github.com/mamineboukal-cyber/DuoHabit)** — a two-person habit tracker with shared accountability and game mechanics.
+<div align="right">
 
-## Beyond the current build
+[Architecture & evaluation ↗](https://github.com/mamineboukal-cyber/PolyChat-AI#architecture)
 
-| Direction | What I'm exploring |
-| :--- | :--- |
-| **Agentic systems** | LangGraph, tool calling and human-in-the-loop workflows |
-| **Reliable intelligence** | Hybrid RAG, LLM evaluation, prompt-injection testing |
-| **Learning frontier** | LangSmith tracing, LoRA fine-tuning |
-| **Next experiment** | RAG CORE — a reusable toolkit extracted from real RAG projects |
+</div>
 
-`Python` · `C` · `FastAPI` · `PostgreSQL / pgvector` · `React` · `Docker` · `GitHub Actions`
+<br/>
 
----
+<a href="https://github.com/mamineboukal-cyber/Smart_Cleaner"><img src="assets/v2/smart-cleaner.svg" width="100%" alt="Smart Cleaner — leakage-aware preprocessing, train-only statistics, interpretable recommendations and reproducible exports. Open repository." /></a>
+
+<br/><br/>
+
+<a href="https://github.com/mamineboukal-cyber/DuoHabit"><img src="assets/v2/duohabit.svg" width="100%" alt="DuoHabit — a full-stack, two-person habit tracker with shared accountability, levels, streaks and weekly duels. Open repository." /></a>
+
+<br/><br/>
+
+<a href="https://github.com/mamineboukal-cyber/customer_purchase_prediction-"><img src="assets/v2/purchase-prediction.svg" width="100%" alt="Customer Purchase Prediction — comparison of three classifiers on 12,330 shopping sessions, reporting F1 scores of 29.91% KNN, 37.79% Naive Bayes, and 56.89% Logistic Regression. Open repository." /></a>
+
+<br/><br/>
+
+<img src="assets/v2/frontier.svg" width="100%" alt="Current exploration: agentic systems, hybrid retrieval, LLM evaluation, LangSmith tracing and LoRA fine-tuning. Next: RAG CORE, a reusable RAG toolkit. Open to AI engineering internships." />
 
 <div align="center">
 
-<sub>BUILD • MEASURE • ITERATE</sub>
-
-[Explore all repositories ↗](https://github.com/mamineboukal-cyber?tab=repositories)
+[LinkedIn ↗](https://www.linkedin.com/in/mohamed-amine-boukal-2614b1370/) &nbsp; · &nbsp; [Email ↗](mailto:mamineboukal@gmail.com) &nbsp; · &nbsp; [All repositories ↗](https://github.com/mamineboukal-cyber?tab=repositories)
 
 </div>
